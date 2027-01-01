@@ -82,7 +82,7 @@ Every run also sets `run-id`, `run-status` and `item-count`.
 
 * Apify Actor: [website-audit-all-in-one](https://apify.com/neocraft/website-audit-all-in-one) (also usable from the Apify Console, API, Python/Node clients, Make, Zapier, MCP/AI agents).
 * More examples (Python, Node.js, curl, AI agents): [Neocraft-tools/apify-examples](https://github.com/Neocraft-tools/apify-examples).
-* Other Neocraft actions: [page-change-monitor-action](https://github.com/Neocraft-tools/page-change-monitor-action), [website-screenshot-action](https://github.com/Neocraft-tools/website-screenshot-action), [company-profile-action](https://github.com/Neocraft-tools/company-profile-action), [hiring-tracker-action](https://github.com/Neocraft-tools/hiring-tracker-action).
+* Other Neocraft actions: [page-change-monitor-action](https://github.com/Neocraft-tools/page-change-monitor-action), [website-screenshot-action](https://github.com/Neocraft-tools/website-screenshot-action).
 
 ## Self-test (maintainers)
 
